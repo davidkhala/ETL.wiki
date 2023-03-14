@@ -1,6 +1,16 @@
 https://resources.pythian.com/hubfs/White-Papers/Migrate-Teradata-to-Google-BigQuery.pdf
 
 # pre-migration considerations
+- a very thorough understanding of the current Teradata environment
+  - Business Process Logic
+  - Teradata Data Model(s)
+  - BTEQ, Stored procedures, and other code
+  - Pipeline dependencies and scheduling requirements
+  - Monitoring, auditing, and logging requirements
+  - Security requirements for the entire stack
+  - Reporting requirements including KPIs and SLAs
+  - CICD and development processes
+
 - In BigQuery there is no direct equivalent for Teradata `Set Table`. We recommend data from all tables be deduplicated on fetch
 - Data type mapping is challenging, there are some data type differences between Teradata and BigQuery
   - it’s critical to review and plan how data will be transformed as it is migrated into the BigQuery 
