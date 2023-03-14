@@ -24,3 +24,8 @@ Typical migration steps
 Pythian chose to use the **Teradata Hadoop Connector** to migrate the data from Teradata into BigQuery. 
 - We set up a Dataproc instance with the Hadoop connector installed and wrote scripts to pull the data from the Teradata instance.
 - The data will be pulled over and stored in GCS Buckets, which will then be imported to BigQuery
+
+Why Not Teradata Data Transfer Service
+- Customer did not allow us to write custom queries to pull the data, but Teradata Data Transfer Service required a datetime column to be defined. 
+- Several tables within the Teradata instance did not have a datetime column we could use, and so the entire table would have been pulled 
+every time. 
