@@ -1,7 +1,8 @@
 https://resources.pythian.com/hubfs/White-Papers/Migrate-Teradata-to-Google-BigQuery.pdf
 
 # pre-migration considerations
-- a very thorough understanding of the current Teradata environment
+
+A very thorough understanding of the current Teradata environment
   - Business Process Logic
   - Teradata Data Model(s)
   - BTEQ, Stored procedures, and other code
@@ -12,11 +13,14 @@ https://resources.pythian.com/hubfs/White-Papers/Migrate-Teradata-to-Google-BigQ
   - CICD and development processes
 
 - In BigQuery there is no direct equivalent for Teradata `Set Table`. We recommend data from all tables be deduplicated on fetch
+
+It’s critical to review and plan how data will be transformed as it is migrated into the BigQuery environment.
 - Data type mapping is challenging, there are some data type differences between Teradata and BigQuery
-  - it’s critical to review and plan how data will be transformed as it is migrated into the BigQuery 
-environment.
-  - Generally, the most defensive data type is used by default to be loaded on to BigQuery. 
-  - In case a need to preserve to a compatible type, do some additional massaging to the data in BigQuery (T in ELT)
+- Generally, the most defensive data type is used by default to be loaded on to BigQuery. 
+- In case a need to preserve to a compatible type, do some additional massaging to the data in BigQuery (T in ELT)
+
+Timeline
+A realistic timeline for most migrations is almost certainly from 9 months up to 24 months
 
 
 # Details of the migration phase
