@@ -7,8 +7,15 @@ https://resources.pythian.com/hubfs/White-Papers/Migrate-Teradata-to-Google-BigQ
   - In case a need to preserve to a compatible type, do some additional massaging to the data in BigQuery (T in ETL)
 
 # Details of the migration phase
-export data from the source system into a flat file and then loading it into BigQuery
-- Use BigQuery Data Transfer Service
+
+Typical migration steps
+- Identify the base data set and point-in-time data (Teradata Queries) for the initial load.
+- Use the **BigQuery Data Transfer Service** or an equivalent tool/process to extract the base data to GCS and then import to BigQuery.
+- Identify process/queries for delta data (while the rest of the migration process is ongoing) and Identify load of delta data to BigQuery. 
+- Identify Data concurrency and consistency test cases.
+- Create the process for loading delta data from Teradata (via the extract to GCS) process to BigQuery.
+- Execute the data concurrent & consistency test cases.
+
  
 
 # Best practices
