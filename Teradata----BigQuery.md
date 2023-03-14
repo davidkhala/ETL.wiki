@@ -16,6 +16,7 @@ Typical migration steps
 - Create the process for loading delta data from Teradata (via the extract to GCS) process to BigQuery.
 - Execute the data concurrent & consistency test cases.
 
- 
+# DATA TRANSFORMATIONS & INTEGRATION
+
 
 # Best practices
