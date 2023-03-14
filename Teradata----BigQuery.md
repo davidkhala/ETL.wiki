@@ -29,3 +29,11 @@ Why Not Teradata Data Transfer Service
 - Customer did not allow us to write custom queries to pull the data, but Teradata Data Transfer Service required a datetime column to be defined. 
 - Several tables within the Teradata instance did not have a datetime column we could use, and so the entire table would have been pulled 
 every time. 
+
+When to use MS SQL server
+
+Data source was archived data from Teradata that was not being changed in any way.
+- The customer copied the data files onto the Google Transfer Appliance.
+- The data was shipped to Google and copied to a GCS Bucket
+- We created a SQL Server instance in GCP using the data files.
+- We wrote sqoop jobs to export the data and load into BigQuery
