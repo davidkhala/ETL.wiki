@@ -15,10 +15,17 @@ https://discourse.getdbt.com/t/could-dbt-be-used-to-migrate-data-between-operati
 
 ## [dbt snapshot](https://docs.getdbt.com/docs/build/snapshots)
 DBT snapshot records changes to a mutable table over time, as a compensation in case 
+- the model will have 2 new columns `dbt_valid_from` and `dbt_valid_to`
+
 ### Use case
 - source data systems are not built to store historical data
-- DBT snapshots are only useful if you run them frequently.
+- DBT snapshots are only useful if you run them frequently
+- You need a data enrichment in ouput model. 
 
+### Usage
+Strategy
+- if there is a timestamp column in source schema can indicate record change, such as `updated_at`, use `strategy='timestamp'`
+- if no timestampe column, use `strategy='check'` 
 
 ## [dbt seed](https://docs.getdbt.com/docs/build/seeds)
 
