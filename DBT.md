@@ -10,3 +10,24 @@ https://discourse.getdbt.com/t/could-dbt-be-used-to-migrate-data-between-operati
 - How do I replace a model atomically (such that there's no down-time for someone querying the table)
 - What if I want to parameterize my schema so I can run these transformations in a development environment?
 - What order do I need to run these statements in? If I run a cascade does it break other things?
+
+# Resource
+
+## [dbt snapshot](https://docs.getdbt.com/docs/build/snapshots)
+DBT snapshot records changes to a mutable table over time, as a compensation in case 
+### Use case
+- source data systems are not built to store historical data
+- DBT snapshots are only useful if you run them frequently.
+
+
+## [dbt seed](https://docs.getdbt.com/docs/build/seeds)
+
+### Use case
+When
+- Dimension table: A list of mappings of country codes to country names
+- A list of test emails to exclude from analysis
+- A list of employee account IDs
+
+When not
+- Loading raw data that has been exported to CSVs
+- Any kind of production data containing sensitive information. For example personal identifiable information (PII) and passwords.
