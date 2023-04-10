@@ -22,11 +22,6 @@ DBT snapshot records changes to a mutable table over time, as a compensation in 
 - DBT snapshots are only useful if you run them frequently
 - You need a data enrichment in ouput model. 
 
-### Usage
-Strategy
-- if there is a timestamp column in source schema can indicate record change, such as `updated_at`, use `strategy='timestamp'`
-- if no timestampe column, use `strategy='check'` 
-
 ## [dbt seed](https://docs.getdbt.com/docs/build/seeds)
 
 ### Use case
