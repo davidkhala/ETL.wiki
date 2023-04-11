@@ -12,6 +12,12 @@ https://discourse.getdbt.com/t/could-dbt-be-used-to-migrate-data-between-operati
 - What order do I need to run these statements in? If I run a cascade does it break other things?
 
 # Resource
+## [dbt test](https://docs.getdbt.com/docs/build/tests)
+Tests are assertions you make in dbt project. When you run `dbt test`, dbt will tell you if each test in your project passes or fails.
+- [Use test in yaml config](https://docs.getdbt.com/reference/resource-properties/tests)
+  - in `model`, `source`, `seed` and `snapshot` resource
+ 
+
 
 ## [dbt snapshot](https://docs.getdbt.com/docs/build/snapshots)
 DBT snapshot records changes to a mutable table over time, as a compensation in case 
