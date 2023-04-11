@@ -45,4 +45,6 @@ Also known as Out-of-the-box tests. There are only 4 types of built-in generic t
 - `not_null`
 - `unique`
 - `accepted_values`
-- `relationships`
+- `relationships`: ensure referential integrity
+  - This test validates that all of the records in a child table have a corresponding record in a parent table.
+ 
