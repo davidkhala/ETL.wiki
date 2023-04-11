@@ -12,11 +12,6 @@ https://discourse.getdbt.com/t/could-dbt-be-used-to-migrate-data-between-operati
 - What order do I need to run these statements in? If I run a cascade does it break other things?
 
 # Resource
-## [dbt test](https://docs.getdbt.com/docs/build/tests)
-Tests are assertions you make in dbt project. When you run `dbt test`, dbt will tell you if each test in your project passes or fails.
-- [Use test in yaml config](https://docs.getdbt.com/reference/resource-properties/tests)
-  - in `model`, `source`, `seed` and `snapshot` resource
- 
 
 
 ## [dbt snapshot](https://docs.getdbt.com/docs/build/snapshots)
@@ -39,3 +34,15 @@ When
 When not
 - Loading raw data that has been exported to CSVs
 - Any kind of production data containing sensitive information. For example personal identifiable information (PII) and passwords.
+
+# [dbt test](https://docs.getdbt.com/docs/build/tests)
+Tests are assertions you make in dbt project. When you run `dbt test`, dbt will tell you if each test in your project passes or fails.
+- [Use test in yaml config](https://docs.getdbt.com/reference/resource-properties/tests)
+  - in `model`, `source`, `seed` and `snapshot` resource
+## generic tests 
+### built-in generic tests
+Also known as Out-of-the-box tests. There are only 4 types of built-in generic test
+- `not_null`
+- `unique`
+- `accepted_values`
+- `relationships`
