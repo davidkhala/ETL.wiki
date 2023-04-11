@@ -18,10 +18,14 @@ https://discourse.getdbt.com/t/could-dbt-be-used-to-migrate-data-between-operati
 DBT snapshot records changes to a mutable table over time, as a compensation in case 
 - the model will have 2 new columns `dbt_valid_from` and `dbt_valid_to`
 
+Blogs
+- [using-dynamic-schemas](https://discourse.getdbt.com/t/using-dynamic-schemas-for-snapshots/1070)
+- [slowly-changing-dimension with DBT](https://servian.dev/modelling-type-1-2-slowly-changing-dimensions-with-dbt-1b80078f290a) 
 ### Use case
 - source data systems are not built to store historical data
 - DBT snapshots are only useful if you run them frequently
 - You need a data enrichment in ouput model. 
+- Type-2 Slowly Changing Dimension
 
 ## [dbt seed](https://docs.getdbt.com/docs/build/seeds)
 
@@ -47,5 +51,6 @@ Also known as Out-of-the-box tests. There are only 4 types of built-in generic t
 - `accepted_values`
 - `relationships`: ensure referential integrity
   - This test validates that all of the records in a child table have a corresponding record in a parent table.
-# Blogs
-- [slowly-changing-dimension with DBT](https://servian.dev/modelling-type-1-2-slowly-changing-dimensions-with-dbt-1b80078f290a) 
+
+
+
