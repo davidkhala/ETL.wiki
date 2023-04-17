@@ -11,7 +11,7 @@ https://discourse.getdbt.com/t/could-dbt-be-used-to-migrate-data-between-operati
 - What if I want to parameterize my schema so I can run these transformations in a development environment?
 - What order do I need to run these statements in? If I run a cascade does it break other things?
 
-# Resource
+# DBT Resource
 
 
 ## [dbt snapshot](https://docs.getdbt.com/docs/build/snapshots)
@@ -52,5 +52,7 @@ Also known as Out-of-the-box tests. There are only 4 types of built-in generic t
 - `relationships`: ensure referential integrity
   - This test validates that all of the records in a child table have a corresponding record in a parent table.
 
-
+# Ecosystem
+- [Library to convert DBT manifest metadata to Airflow tasks](https://github.com/getindata/dbt-airflow-factory)
+- [CLI for data pipeline](https://github.com/getindata/data-pipelines-cli/)
 
