@@ -27,7 +27,7 @@ Blogs
 - You need a data enrichment in ouput model. 
 - Type-2 Slowly Changing Dimension
 
-## [dbt seed](https://docs.getdbt.com/docs/build/seeds)
+## [dbt seed](https://github.com/davidkhala/ETL/blob/main/dbt/seed.md)
 
 ### Use case
 When
