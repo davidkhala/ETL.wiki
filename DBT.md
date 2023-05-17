@@ -52,6 +52,9 @@ Also known as Out-of-the-box tests. There are only 4 types of built-in generic t
 - `relationships`: ensure referential integrity
   - This test validates that all of the records in a child table have a corresponding record in a parent table.
 
+# DBT cloud
+- [Demos with Experts(2023)](https://www.getdbt.com/resources/dbt-cloud-demos-with-experts-recordings/?utm_campaign=fy-2024_biweekly-demos_aw&utm_medium=email&_hsmi=251379977&_hsenc=p2ANqtz-8085VmeI-UEHndfI_FMCZt_SNBckmeJizn9y1mePNC7n2CRppLq7Y-WpXTA1y2byVXoqpQ4hN7kmvnH-GdcQTTMOKIUQ&utm_source=hs-email)
+
 # Ecosystem
 - [Library to convert DBT manifest metadata to Airflow tasks](https://github.com/getindata/dbt-airflow-factory)
 - [CLI for data pipeline](https://github.com/getindata/data-pipelines-cli/)
