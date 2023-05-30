@@ -1,4 +1,5 @@
-
+# DBT project
+all a project needs is the `dbt_project.yml` project configuration file
 
 # DBT Resource
 | Resource  | Description  |
@@ -39,7 +40,7 @@ When not
 - Loading raw data that has been exported to CSVs
 - Any kind of production data containing sensitive information. For example personal identifiable information (PII) and passwords.
 
-# [dbt test](https://github.com/davidkhala/ETL/blob/main/dbt/test.md)
+## [dbt test](https://github.com/davidkhala/ETL/blob/main/dbt/test.md)
 
 
 # DBT cloud
