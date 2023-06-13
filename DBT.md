@@ -1,3 +1,5 @@
+# DBT
+transform their data by simply writing select statements
 # DBT project
 all a project needs is the `dbt_project.yml` project configuration file
 
