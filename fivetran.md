@@ -3,5 +3,8 @@
 - DBT: Feature [Integration for dbt Core] is included from Starter tier
 - freemium SaaS
 - Data residency: No HK
+- java based  
+
+
 # fivetran
 specializes in the extraction of data to warehouses
