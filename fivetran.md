@@ -3,7 +3,7 @@
 - DBT: Feature [Integration for dbt Core] is included from Starter tier
 - freemium SaaS
 - Data residency: No HK
-- java based  
+- java: implemented by java
 
 
 # fivetran
