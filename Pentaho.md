@@ -9,4 +9,5 @@ https://www.hitachivantara.com/en-us/pdf/implementation-guide/three-steps-to-ins
 - drag-and-drop transformations
 - java: 11-18
 - Hadoop addon
+- Thick client: like Oracle Data Integrator (ODI)
 
