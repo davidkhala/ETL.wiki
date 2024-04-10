@@ -1,6 +1,9 @@
 # Pentaho Data Integration (PDI)
 https://www.hitachivantara.com/pentaho/pentaho-plus-platform/data-integration-analytics/pentaho-community-edition.html
 
+## KETTLE
+https://github.com/pentaho/pentaho-kettle
+
 # install
 https://www.hitachivantara.com/en-us/pdf/implementation-guide/three-steps-to-install-pentaho-data-integration-ce.pdf
 
