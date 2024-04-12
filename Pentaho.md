@@ -1,7 +1,6 @@
 # Pentaho Data Integration (PDI)
 - aka KETTLE
-- java
-- OS certification: windows server
+
 
 https://www.hitachivantara.com/pentaho/pentaho-plus-platform/data-integration-analytics/pentaho-community-edition.html
 
@@ -18,5 +17,7 @@ https://www.hitachivantara.com/en-us/pdf/implementation-guide/three-steps-to-ins
 - drag-and-drop transformations
 - java: 11-18
 - Hadoop addon
-- Thick client: like Oracle Data Integrator (ODI)
-
+- based on db connection
+- Thick client
+  - like Oracle Data Integrator (ODI)
+  - Dev environment requires desktop module (linux desktop, window server), but the runtime can be server only
