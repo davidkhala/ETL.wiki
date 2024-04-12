@@ -1,5 +1,7 @@
 # Pentaho Data Integration (PDI)
 - aka KETTLE
+- java
+
 https://www.hitachivantara.com/pentaho/pentaho-plus-platform/data-integration-analytics/pentaho-community-edition.html
 
 https://github.com/pentaho/pentaho-kettle
