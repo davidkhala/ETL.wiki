@@ -1,4 +1,4 @@
-Concept `Data Lake` is defined by Pentaho CTO James Dixon
+Concept **Data Lake** is defined by Pentaho CTO James Dixon in 2010
 
 # Pentaho Data Integration (PDI)
 - aka KETTLE
