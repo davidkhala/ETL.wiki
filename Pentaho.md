@@ -1,3 +1,5 @@
+Concept `Data Lake` is defined by Pentaho CTO James Dixon
+
 # Pentaho Data Integration (PDI)
 - aka KETTLE
 
