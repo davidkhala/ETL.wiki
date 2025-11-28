@@ -51,6 +51,7 @@ When not
 # Ecosystem
 - [Library to convert DBT manifest metadata to Airflow tasks](https://github.com/getindata/dbt-airflow-factory)
 - [CLI for data pipeline](https://github.com/getindata/data-pipelines-cli/)
+- [Data Warehouse migrations for dbt.](https://github.com/troyharvey/migro)
 
 # Other refs
 - [using-wildcard-source-tables](https://towardsdatascience.com/combine-dbt-models-into-a-single-target-table-9873679ffd9b)
