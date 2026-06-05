@@ -3,12 +3,7 @@ Concept **Data Lake** is defined by Pentaho CTO James Dixon in 2010
 # Pentaho Data Integration (PDI)
 - aka KETTLE
 
-## install
-[guide](https://www.hitachivantara.com/en-us/pdf/implementation-guide/three-steps-to-install-pentaho-data-integration-ce.pdf)
 
-[Source](https://github.com/pentaho/pentaho-kettle)
-- [release](https://www.hitachivantara.com/pentaho/pentaho-plus-platform/data-integration-analytics/pentaho-community-edition.html)
-- release not available in source
 
 ## tags
 - a part of the Hitachi Vantara Community
